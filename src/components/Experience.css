@@ -1,0 +1,48 @@
+.timeline {
+  list-style: none;
+  border-left: 1px solid var(--border);
+  margin-left: 6px;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 36px 28px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 6px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.timeline-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.timeline-top h3 {
+  font-size: 1.2rem;
+}
+
+.period {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--grey);
+}
+
+.company {
+  color: var(--green);
+  font-size: 0.95rem;
+}
+
+.job-desc {
+  margin-top: 8px;
+  color: var(--grey);
+}

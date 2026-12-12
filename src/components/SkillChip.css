@@ -1,0 +1,84 @@
+.skill-chip {
+  position: relative;
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(61, 214, 160, 0.55);
+  background: rgba(61, 214, 160, 0.09);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--white);
+  white-space: nowrap;
+  outline: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.skill-chip.has-uses {
+  cursor: pointer;
+}
+
+.skill-chip.has-uses:hover,
+.skill-chip.has-uses:focus {
+  background: rgba(61, 214, 160, 0.22);
+  border-color: var(--green);
+  z-index: 20;
+}
+
+.skill-tip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(calc(-50% + var(--shift, 0px)));
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+  max-width: calc(100vw - 24px);
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(61, 214, 160, 0.5);
+  background: #0f151c;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  white-space: normal;
+  text-align: left;
+  font-weight: 400;
+  cursor: default;
+}
+
+.skill-chip.has-uses:hover .skill-tip,
+.skill-chip.has-uses:focus .skill-tip {
+  display: flex;
+}
+
+/* invisible bridge so the card stays open while the pointer moves onto it */
+.skill-tip::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  height: 12px;
+}
+
+.tip-title {
+  font-size: 0.95rem;
+  color: var(--white);
+}
+
+.tip-use {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tip-project {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--green);
+}
+
+.tip-text {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: #bdc7d1;
+}
