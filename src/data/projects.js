@@ -19,7 +19,7 @@ export const projects = [
     title: "Connectedlife",
     subtitle: "AI-powered healthcare & wellness platform",
     client: "Singapore",
-    role: "Senior Developer",
+    role: "Senior Software Engineer",
     summary:
       "A SaaS platform that tracks 70+ biomarkers across 10 health groups to give users personalized, real-time health insights.",
     highlights: [
@@ -121,16 +121,9 @@ export const projects = [
   {
     title: "Finishr (StrideMilestone)",
     logo: "projects/finishr/logo.svg",
-    images: [
-      { file: "projects/finishr/splash.jpg", w: 706, h: 1600, caption: "Mobile: splash screen" },
-      { file: "projects/finishr/profile.jpg", w: 390, h: 1022, caption: "Mobile: runner profile and trophy showcase" },
-      { file: "projects/finishr/dashboard.jpg", w: 900, h: 1357, caption: "Admin: dashboard and activity analytics" },
-      { file: "projects/finishr/marathons.jpg", w: 1200, h: 281, caption: "Admin: marathon management" },
-      { file: "projects/finishr/rewards.jpg", w: 1200, h: 1429, caption: "Admin: rewards and badges catalog" },
-      { file: "projects/finishr/fulfillment.jpg", w: 1200, h: 960, caption: "Admin: shipping and fulfillment queue" },
-    ],
     subtitle: "Gamified fitness & marathon platform",
     wide: true,
+    client: "Personal project",
     role: "Architect & Full-Stack Developer",
     summary:
       "A full-stack, gamified fitness ecosystem that turns everyday walking and running into milestone-driven virtual marathons. Runners buy marathon challenges on mobile, track workouts live with GPS and pedometer sensors, climb distance leaderboards, and unlock digital badges and real, shippable physical medals.",
@@ -167,5 +160,32 @@ export const projects = [
       "TypeScript", "React Native (Expo)", "Next.js 14", "NestJS 10", "PostgreSQL 16", "TypeORM", "Redis",
       "Redux Toolkit", "Tailwind CSS", "Zod", "Razorpay", "Stripe", "Shiprocket", "Docker", "GitHub Actions", "Jest",
     ],
+  },
+  {
+    title: "Restaurant Management System",
+    subtitle: "AI-driven restaurant automation",
+    client: "Personal project",
+    role: "Architect & Full-Stack Developer",
+    status: "In progress",
+    summary:
+      "A fully automatic restaurant management system that uses LLM agents and retrieval-augmented generation (RAG) to automate day-to-day restaurant operations. Currently under active development.",
+    highlights: [
+      "Building the system around LangChain and RAG so operations can be handled automatically.",
+    ],
+    tags: ["LangChain", "RAG", "AI Agents"],
+  },
+  {
+    title: "Job Portal Extractor & Automation",
+    subtitle: "LinkedIn and job portal data extraction",
+    client: "Personal project",
+    role: "Architect & Full-Stack Developer",
+    status: "In progress",
+    summary:
+      "A tool that extracts job listings from LinkedIn and other job portals and automates the follow-up process end to end. Currently under active development.",
+    highlights: [
+      "Building extractors for LinkedIn and other job portals, organised as a monorepo.",
+      "Automating the process that follows extraction.",
+    ],
+    tags: ["Data Extraction", "Automation", "Monorepo"],
   },
 ];

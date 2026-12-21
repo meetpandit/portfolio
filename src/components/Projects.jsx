@@ -28,6 +28,12 @@ export default function Projects() {
                 <dt>Role</dt>
                 <dd>{project.role}</dd>
               </div>
+              {project.status && (
+                <div>
+                  <dt>Status</dt>
+                  <dd>{project.status}</dd>
+                </div>
+              )}
               {project.client && (
                 <div>
                   <dt>Client</dt>

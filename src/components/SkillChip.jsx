@@ -11,12 +11,15 @@ export default function SkillChip({ skill }) {
   const placeTip = () => {
     const tip = tipRef.current;
     if (!tip) return;
-    tip.style.setProperty("--shift", "0px");
+    // Measure the unshifted position by removing the current shift, so the
+    // result never depends on stale DOM state.
     const rect = tip.getBoundingClientRect();
+    const left = rect.left - shift;
+    const right = rect.right - shift;
     const margin = 12;
     let next = 0;
-    if (rect.left < margin) next = margin - rect.left;
-    else if (rect.right > window.innerWidth - margin) next = window.innerWidth - margin - rect.right;
+    if (left < margin) next = margin - left;
+    else if (right > window.innerWidth - margin) next = window.innerWidth - margin - right;
     setShift(next);
   };
 
