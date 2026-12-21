@@ -48,7 +48,7 @@ export const projects = [
   {
     title: "Apperone",
     subtitle: "Group Travel Management Platform",
-    role: "Tech Lead",
+    role: "Senior Software Engineer",
     summary:
       "A multi-tenant group travel management platform with role-based access, online payments and an AI chatbot.",
     highlights: [
