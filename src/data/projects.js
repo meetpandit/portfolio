@@ -161,31 +161,4 @@ export const projects = [
       "Redux Toolkit", "Tailwind CSS", "Zod", "Razorpay", "Stripe", "Shiprocket", "Docker", "GitHub Actions", "Jest",
     ],
   },
-  {
-    title: "Restaurant Management System",
-    subtitle: "AI-driven restaurant automation",
-    client: "Personal project",
-    role: "Architect & Full-Stack Developer",
-    status: "In progress",
-    summary:
-      "A fully automatic restaurant management system that uses LLM agents and retrieval-augmented generation (RAG) to automate day-to-day restaurant operations. Currently under active development.",
-    highlights: [
-      "Building the system around LangChain and RAG so operations can be handled automatically.",
-    ],
-    tags: ["LangChain", "RAG", "AI Agents"],
-  },
-  {
-    title: "Job Portal Extractor & Automation",
-    subtitle: "LinkedIn and job portal data extraction",
-    client: "Personal project",
-    role: "Architect & Full-Stack Developer",
-    status: "In progress",
-    summary:
-      "A tool that extracts job listings from LinkedIn and other job portals and automates the follow-up process end to end. Currently under active development.",
-    highlights: [
-      "Building extractors for LinkedIn and other job portals, organised as a monorepo.",
-      "Automating the process that follows extraction.",
-    ],
-    tags: ["Data Extraction", "Automation", "Monorepo"],
-  },
 ];
