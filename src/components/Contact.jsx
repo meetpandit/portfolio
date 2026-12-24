@@ -4,7 +4,7 @@ import "./Contact.css";
 
 const SCRIPT = [
   { cmd: "whoami", out: "Meet Pandit, Senior Software Engineer" },
-  { cmd: "status", out: "open to remote roles, any time zone" },
+  { cmd: "status", out: "remote only · full time, part time or contract" },
   { cmd: "stack --list", out: "Java · Node.js · NestJS · React · Python" },
   { cmd: "contact --now", out: "ready when you are" },
 ];
@@ -93,11 +93,11 @@ export default function Contact() {
         <div className="contact-main">
           <span className="contact-status">
             <span className="status-dot" aria-hidden="true" />
-            Available for remote roles
+            Available for remote roles &middot; full time, part time &amp; contract
           </span>
           <h2>Let's work together</h2>
           <p>
-            Open to remote roles &middot; {profile.location} &middot; flexible with any time zone
+            Full time &middot; Part time &middot; Contract &middot; {profile.location} &middot; flexible with any time zone
           </p>
           <div className="contact-actions">
             <a className="btn-primary" href={`mailto:${profile.email}`}>
